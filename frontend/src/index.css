@@ -1,0 +1,70 @@
+@import "tailwindcss";
+
+/* ThesisForge Purple Theme */
+:root {
+  --color-primary: #7C3AED;
+  --color-secondary: #A855F7;
+  --color-accent: #C084FC;
+  --color-bg-dark: #1E1B4B;
+  --color-bg-light: #F5F3FF;
+  --color-text: #111827;
+  --color-text-light: #E5E7EB;
+}
+
+body {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  background: linear-gradient(135deg, #1E1B4B 0%, #312E81 50%, #1E1B4B 100%);
+  min-height: 100vh;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(124, 58, 237, 0.1);
+}
+
+::-webkit-scrollbar-thumb {
+  background: #7C3AED;
+  border-radius: 4px;
+}
+
+/* Glass card effect */
+.glass-card {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Status badges */
+.badge-verified {
+  background-color: #10B981;
+  color: white;
+}
+
+.badge-probable {
+  background-color: #F59E0B;
+  color: white;
+}
+
+.badge-unverified {
+  background-color: #EF4444;
+  color: white;
+}
+
+/* Loading spinner */
+.spinner {
+  border: 3px solid rgba(124, 58, 237, 0.3);
+  border-top: 3px solid #7C3AED;
+  border-radius: 50%;
+  width: 24px;
+  height: 24px;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
